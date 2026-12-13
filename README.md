@@ -18,4 +18,21 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 ## Investigations
 - [Investigation 01: Failed Windows Logons](docs/investigation-01-failed-logons.md): 5 failed logons (event 4625, rule 60122, level 5) detected from the Windows 11 agent. Verdict: benign true positive from an intentional test.
 
-## Eviden
+## Evidence
+![Wazuh agent active](week1-agent-active.png)
+![Failed logons in Wazuh Threat Hunting](evidence/event-log.png)
+![Wazuh Threat Hunting view](evidence/threat-hunting.png)
+
+## Repo Contents
+- [`docs/setup.md`](docs/setup.md): step-by-step build notes
+- [`docs/troubleshooting.md`](docs/troubleshooting.md): problems hit and how they were fixed
+- [`docs/investigation-template.md`](docs/investigation-template.md): alert investigation write-up
+- [`docs/investigation-01-failed-logons.md`](docs/investigation-01-failed-logons.md): completed investigation of failed Windows logons
+- [`evidence/`](evidence/): screenshots supporting the investigations
+- [`resources.md`](resources.md): learning platforms and reference sites
+
+## Skills Demonstrated
+Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (event 4625), MITRE ATT&CK mapping, incident documentation.
+
+## Status
+Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 in progress: Investigation 01 (failed logons) documented. Next: a second scenario (failed logons followed by a success, event 4624), then final polish in Week 4.
