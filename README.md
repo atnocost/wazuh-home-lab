@@ -26,3 +26,5 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 
 ## Skills Demonstrated
 Log collection, SIEM deployment, endpoint monitoring, alert triage, incident documentation,
+## Status
+Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 next: alert investigation.
