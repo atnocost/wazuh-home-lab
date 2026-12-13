@@ -5,9 +5,9 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 
 ## Environment
 - Host: MacBook (Apple M2, 16 GB RAM)
-- Virtualization: UTM running Windows 11 Arm64
-- Wazuh: deployed with Docker (`wazuh-docker`, tag `v4.10.0`)
-- Agent: Wazuh Windows agent, version matched to the manager
+- Virtualization: UTM running Windows 11 Arm64 (64 GB disk)
+- Wazuh: deployed with Docker (`wazuh-docker`, tag `v4.10.0`, single-node)
+- Agent: Wazuh Windows agent v4.10.0, matched to the manager
 
 ## Four-Week Plan
 - **Week 1:** Set up the Windows 11 VM, Docker Desktop and the repo.
@@ -15,12 +15,14 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 - **Week 3:** Generate and investigate an alert, covering triage, timeline and findings.
 - **Week 4:** Write up the documentation, add screenshots and polish the repo.
 
+## Evidence
+![Wazuh agent active](week1-agent-active.png)
+
 ## Repo Contents
-- `resources.md`: learning platforms and reference sites
-- `docs/`: setup notes, screenshots and investigation write-ups (coming soon)
+- [`docs/setup.md`](docs/setup.md): step-by-step build notes
+- [`docs/troubleshooting.md`](docs/troubleshooting.md): problems hit and how they were fixed
+- [`docs/investigation-template.md`](docs/investigation-template.md): alert investigation write-up
+- [`resources.md`](resources.md): learning platforms and reference sites
 
 ## Skills Demonstrated
-Log collection, SIEM deployment, endpoint monitoring, alert triage, incident documentation.
-
-## Status
-Week 1 in progress: Windows 11 VM installed.
+Log collection, SIEM
