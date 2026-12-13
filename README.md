@@ -25,4 +25,4 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 - [`resources.md`](resources.md): learning platforms and reference sites
 
 ## Skills Demonstrated
-Log collection, SIEM
+Log collection, SIEM deployment, endpoint monitoring, alert triage, incident documentation,
