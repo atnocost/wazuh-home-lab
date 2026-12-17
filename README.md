@@ -18,6 +18,7 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 ## Investigations
 - [Investigation 01: Failed Windows Logons](docs/investigation-01-failed-logons.md): five failed logons (event 4625, rule 60122, level 5) detected from the Windows 11 agent. Verdict: benign true positive from an intentional test.
 - [Investigation 02: Failed Logons Followed by a Successful Logon](docs/investigation-02-failures-then-success.md): four failed logons (event 4625, rule 60122, level 5) followed about 13 seconds later by a successful interactive logon (event 4624, rule 60118, level 3) for the same local account. Verdict: benign true positive from an intentional test.
+- [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
 
 ## Evidence
 
@@ -43,11 +44,12 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 - [`docs/investigation-template.md`](docs/investigation-template.md): alert investigation write-up
 - [`docs/investigation-01-failed-logons.md`](docs/investigation-01-failed-logons.md): completed investigation of failed Windows logons
 - [`docs/investigation-02-failures-then-success.md`](docs/investigation-02-failures-then-success.md): completed investigation of failed logons followed by a success
+- [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
 - [`evidence/`](evidence/): screenshots supporting the investigations
 - [`resources.md`](resources.md): learning platforms and reference sites
 
 ## Skills Demonstrated
-Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625 and 4624), MITRE ATT&CK mapping, incident documentation.
+Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), MITRE ATT&CK mapping, incident documentation.
 
 ## Status
-Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons) and Investigation 02 (failures followed by a success) documented. Next: Week 4 polish, including screenshots and a final README pass.
+Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success) and Investigation 03 (local account creation and privilege escalation) documented. Next: Week 4 polish, including screenshots and a final README pass.
