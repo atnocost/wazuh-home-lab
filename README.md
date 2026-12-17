@@ -52,3 +52,14 @@ Each investigation document includes its own screenshots. The four below show th
 - [`docs/troubleshooting.md`](docs/troubleshooting.md): problems hit and how they were fixed
 - [`docs/investigation-template.md`](docs/investigation-template.md): alert investigation write-up template
 - [`docs/investigation-01-failed-logons.md`](docs/investigation-01-failed-logons.md): completed investigation of failed Windows logons
+- [`docs/investigation-02-failures-then-success.md`](docs/investigation-02-failures-then-success.md): completed investigation of failed logons followed by a success
+- [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
+- [`docs/investigation-04-sysmon.md`](docs/investigation-04-sysmon.md): completed investigation of Sysmon deployment and alert triage
+- [`evidence/`](evidence/): all screenshots supporting the investigations
+- [`resources.md`](resources.md): learning platforms and reference sites
+
+## Skills Demonstrated
+Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), Sysmon deployment and event triage, MITRE ATT&CK mapping, incident documentation.
+
+## Status
+All four weeks complete. Weeks 1–2: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3: Investigations 01 to 04 documented. Week 4: write-ups finished and screenshots added.
