@@ -18,7 +18,7 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 ## Investigations
 - [Investigation 01: Failed Windows Logons](docs/investigation-01-failed-logons.md): five failed logons (event 4625, rule 60122, level 5) detected from the Windows 11 agent. Verdict: benign true positive from an intentional test.
 - [Investigation 02: Failed Logons Followed by a Successful Logon](docs/investigation-02-failures-then-success.md): four failed logons (event 4625, rule 60122, level 5) followed about 13 seconds later by a successful interactive logon (event 4624, rule 60118, level 3) for the same local account. Verdict: benign true positive from an intentional test.
-- [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
+- [Investigation 03: Local Account Creation and Privilege Escalation](docs/investigation-03-account-creation.md): a test local account (`labtest01`) was created (event 4720, rule 60109, level 8), added to the Administrators group (event 4732, rule 60154, level 12), then deleted (event 4726, rule 60111, level 8). Verdict: benign true positive from an intentional test.
 
 ## Evidence
 
