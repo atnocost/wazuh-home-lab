@@ -13,7 +13,7 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 - Wazuh: deployed with Docker (`wazuh-docker`, tag `v4.10.0`, single-node)
 - Agent: Wazuh Windows agent v4.10.0 (`win11-lab`, ID 001)
 
-## Four-Week Plan
+## Project Plan
 - **Week 1:** Set up the Windows 11 VM, Docker Desktop and the repo.
 - **Week 2:** Deploy Wazuh, install the Windows agent and confirm it shows Active.
 - **Week 3:** Generate and investigate alerts, covering triage, timeline and findings.
@@ -62,4 +62,4 @@ Each investigation document includes its own screenshots. The four below show th
 Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), Sysmon deployment and event triage, MITRE ATT&CK mapping, incident documentation.
 
 ## Status
-All four weeks complete. Weeks 1–2: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3: Investigations 01 to 04 documented. Week 4: write-ups finished and screenshots added.
+All four planned phases complete, December 13–17, 2026. Weeks 1–2: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3: Investigations 01 to 04 documented. Week 4: write-ups finished and screenshots added.
