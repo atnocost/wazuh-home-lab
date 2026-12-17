@@ -53,5 +53,29 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 ## Skills Demonstrated
 Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), MITRE ATT&CK mapping, incident documentation.
 
+## Screenshots
+
+**Investigation 03: local account creation and privilege escalation.**
+
+Account created (event 4720):
+
+![Investigation 03 event 4720](evidence/inv03-4720.png)
+
+Account added to groups (event 4732):
+
+![Investigation 03 event 4732](evidence/inv03-4732.png)
+
+Account deleted (event 4726). The dashboard shows 4 hits because earlier test attempts are included here; they are excluded from the documented timeline:
+
+![Investigation 03 event 4726](evidence/inv03-4726.png)
+
+**Investigation 04: Sysmon alerts in Threat Hunting.**
+
+![Sysmon alerts in Threat Hunting](evidence/sysmon-threat-hunting.png)
+
+![Level 12 sdbinst.exe alert](evidence/sysmon-level-12-threat.png)
+
+![Level 12 sdbinst.exe alert detail](evidence/sysmon-level-12-threat-02.png)
+
 ## Status
 Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success), Investigation 03 (local account creation and privilege escalation) and Investigation 04 (Sysmon deployment and alert triage) documented. Next: Week 4 polish, including screenshots and a final README pass.
