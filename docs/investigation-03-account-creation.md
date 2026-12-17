@@ -36,6 +36,8 @@ Dashboard times are 3 hours ahead of the VM clock.
 ## Evidence
 ![4720 account created](../evidence/inv03-4720.png)
 ![4732 group changes](../evidence/inv03-4732.png)
+Account deleted (event 4726). The dashboard shows 4 hits because earlier test attempts are included here; they are excluded from the documented timeline.
+
 ![4726 account deleted](../evidence/inv03-4726.png)
 
 ## Analysis

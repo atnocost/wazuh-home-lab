@@ -41,3 +41,13 @@ last failure and 05:29:22.106 UTC for the success.
 | Logon process | User32 |
 | Event record ID | 20360 |
 | System time (UTC)
+
+## Screenshots
+
+Four failed logons (event 4625, rule 60122, level 5):
+
+![Four failed logons](../evidence/inv02-failures.png)
+
+Successful logon about 13 seconds later (event 4624, rule 60118, level 3):
+
+![Successful logon](../evidence/inv02-success.png)
