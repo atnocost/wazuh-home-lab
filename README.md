@@ -19,6 +19,7 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 - [Investigation 01: Failed Windows Logons](docs/investigation-01-failed-logons.md): five failed logons (event 4625, rule 60122, level 5) detected from the Windows 11 agent. Verdict: benign true positive from an intentional test.
 - [Investigation 02: Failed Logons Followed by a Successful Logon](docs/investigation-02-failures-then-success.md): four failed logons (event 4625, rule 60122, level 5) followed about 13 seconds later by a successful interactive logon (event 4624, rule 60118, level 3) for the same local account. Verdict: benign true positive from an intentional test.
 - [Investigation 03: Local Account Creation and Privilege Escalation](docs/investigation-03-account-creation.md): a test local account (`labtest01`) was created (event 4720, rule 60109, level 8), added to the Administrators group (event 4732, rule 60154, level 12), then deleted (event 4726, rule 60111, level 8). Verdict: benign true positive from an intentional test.
+- [Investigation 04: Sysmon Deployment and Alert Triage](docs/investigation-04-sysmon.md): Sysmon enabled on the Windows 11 VM and forwarded to Wazuh. Of 27 Sysmon alerts, 26 were level 3 discovery alerts (rules 92031 and 92039) from the Wazuh agent startup checks, and one was a level 12 alert (rule 92058) for `sdbinst.exe`. Verdict: benign; the level 12 alert was a signed Microsoft binary launched by the Program Compatibility Assistant.
 
 ## Evidence
 
@@ -45,6 +46,7 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 - [`docs/investigation-01-failed-logons.md`](docs/investigation-01-failed-logons.md): completed investigation of failed Windows logons
 - [`docs/investigation-02-failures-then-success.md`](docs/investigation-02-failures-then-success.md): completed investigation of failed logons followed by a success
 - [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
+- [`docs/investigation-04-sysmon.md`](docs/investigation-04-sysmon.md): completed investigation of Sysmon deployment and alert triage
 - [`evidence/`](evidence/): screenshots supporting the investigations
 - [`resources.md`](resources.md): learning platforms and reference sites
 
@@ -52,6 +54,4 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), MITRE ATT&CK mapping, incident documentation.
 
 ## Status
-Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success) and Investigation 03 (local account creation and privilege escalation) documented. Next: Week 4 polish, including screenshots and a final README pass.
-
-- [Investigation 04: Sysmon Deployment and Alert Triage](docs/investigation-04-sysmon.md)
+Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success), Investigation 03 (local account creation and privilege escalation) and Investigation 04 (Sysmon deployment and alert triage) documented. Next: Week 4 polish, including screenshots and a final README pass.
