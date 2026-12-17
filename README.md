@@ -53,3 +53,5 @@ Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows even
 
 ## Status
 Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success) and Investigation 03 (local account creation and privilege escalation) documented. Next: Week 4 polish, including screenshots and a final README pass.
+
+- [Investigation 04: Sysmon Deployment and Alert Triage](docs/investigation-04-sysmon.md)
