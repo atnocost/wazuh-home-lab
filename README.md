@@ -23,6 +23,8 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 
 ## Evidence
 
+**Lab setup and Threat Hunting overview.**
+
 **Wazuh agent active**
 
 ![Wazuh agent active](evidence/week1-agent-active.png)
@@ -39,21 +41,15 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 
 ![Authentication dashboard](evidence/threat-hunting-2.png)
 
-## Repo Contents
-- [`docs/setup.md`](docs/setup.md): step-by-step build notes
-- [`docs/troubleshooting.md`](docs/troubleshooting.md): problems hit and how they were fixed
-- [`docs/investigation-template.md`](docs/investigation-template.md): alert investigation write-up
-- [`docs/investigation-01-failed-logons.md`](docs/investigation-01-failed-logons.md): completed investigation of failed Windows logons
-- [`docs/investigation-02-failures-then-success.md`](docs/investigation-02-failures-then-success.md): completed investigation of failed logons followed by a success
-- [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
-- [`docs/investigation-04-sysmon.md`](docs/investigation-04-sysmon.md): completed investigation of Sysmon deployment and alert triage
-- [`evidence/`](evidence/): screenshots supporting the investigations
-- [`resources.md`](resources.md): learning platforms and reference sites
+**Investigation 02: failed logons followed by a successful logon.**
 
-## Skills Demonstrated
-Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), MITRE ATT&CK mapping, incident documentation.
+Four failed logons (event 4625, rule 60122, level 5):
 
-## Screenshots
+![Investigation 02 failed logons](evidence/inv02-failures.png)
+
+Successful logon about 13 seconds later (event 4624, rule 60118, level 3):
+
+![Investigation 02 successful logon](evidence/inv02-success.png)
 
 **Investigation 03: local account creation and privilege escalation.**
 
@@ -83,5 +79,19 @@ Alert details for the same `sdbinst.exe` event (rule 92058).
 
 ![Level 12 sdbinst.exe alert detail](evidence/sysmon-level-12-threat-02.png)
 
+## Repo Contents
+- [`docs/setup.md`](docs/setup.md): step-by-step build notes
+- [`docs/troubleshooting.md`](docs/troubleshooting.md): problems hit and how they were fixed
+- [`docs/investigation-template.md`](docs/investigation-template.md): alert investigation write-up
+- [`docs/investigation-01-failed-logons.md`](docs/investigation-01-failed-logons.md): completed investigation of failed Windows logons
+- [`docs/investigation-02-failures-then-success.md`](docs/investigation-02-failures-then-success.md): completed investigation of failed logons followed by a success
+- [`docs/investigation-03-account-creation.md`](docs/investigation-03-account-creation.md): completed investigation of local account creation and privilege escalation
+- [`docs/investigation-04-sysmon.md`](docs/investigation-04-sysmon.md): completed investigation of Sysmon deployment and alert triage
+- [`evidence/`](evidence/): screenshots supporting the investigations
+- [`resources.md`](resources.md): learning platforms and reference sites
+
+## Skills Demonstrated
+Log collection, SIEM deployment, endpoint monitoring, alert triage, Windows event log analysis (events 4625, 4624, 4720, 4732 and 4726), MITRE ATT&CK mapping, incident documentation.
+
 ## Status
-Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success), Investigation 03 (local account creation and privilege escalation) and Investigation 04 (Sysmon deployment and alert triage) documented. Next: Week 4 polish, including screenshots and a final README pass.
+Weeks 1–2 complete: Windows 11 VM running, Wazuh deployed in Docker, agent Active. Week 3 complete: Investigation 01 (failed logons), Investigation 02 (failures followed by a success), Investigation 03 (local account creation and privilege escalation) and Investigation 04 (Sysmon deployment and alert triage) documented. Week 4 complete: write-ups finished and screenshots added to the README.
