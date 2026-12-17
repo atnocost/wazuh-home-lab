@@ -71,9 +71,15 @@ Account deleted (event 4726). The dashboard shows 4 hits because earlier test at
 
 **Investigation 04: Sysmon alerts in Threat Hunting.**
 
+Sysmon alerts in Threat Hunting: 27 alerts over the last 24 hours (rules 92031, 92039 and 92058).
+
 ![Sysmon alerts in Threat Hunting](evidence/sysmon-threat-hunting.png)
 
+Rule 92058 (level 12): `sdbinst.exe` launched by the Program Compatibility Assistant.
+
 ![Level 12 sdbinst.exe alert](evidence/sysmon-level-12-threat.png)
+
+Alert details for the same `sdbinst.exe` event (rule 92058).
 
 ![Level 12 sdbinst.exe alert detail](evidence/sysmon-level-12-threat-02.png)
 
