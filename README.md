@@ -24,7 +24,7 @@ Build a small SIEM/XDR lab that collects Windows 11 logs in Wazuh, then investig
 
 **Wazuh agent active**
 
-![Wazuh agent active](week1-agent-active.png)
+![Wazuh agent active](evidence/week1-agent-active.png)
 
 **Failed logons in Wazuh Threat Hunting**
 
